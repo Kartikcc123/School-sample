@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Subtle ken-burns effect for hero backgrounds */
+@keyframes kenBurns {
+	0% { transform: scale(1) translate(0,0); }
+	50% { transform: scale(1.06) translate(-1%, -0.6%); }
+	100% { transform: scale(1) translate(0,0); }
+}
+
+.ken-burns {
+	background-position: center center;
+	animation: kenBurns 18s ease-in-out infinite;
+	will-change: transform, background-position;
+}
